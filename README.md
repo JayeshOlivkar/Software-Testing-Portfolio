@@ -1,66 +1,39 @@
-# SauceDemo E-Commerce Website – Manual Testing Project
+# Software Testing Portfolio
 
-## Project Overview
-This project focuses on manual testing of the SauceDemo E-Commerce web application. The objective is to verify the functionality of different modules and identify potential defects.
+## About Me
+I am learning Software Testing and building practical projects to develop my skills in Manual Testing and Automation Testing.
 
-## Application Under Test
-- Application: SauceDemo
-- Website: https://www.saucedemo.com/
-- Testing Type: Manual Testing
+## Skills
+- Manual Testing
+- Test Case Design
+- Test Scenario Preparation
+- Test Execution
+- Bug Reporting
+- Java
+- SQL
+- HTML & CSS
+
+## Projects
+
+### 1. SauceDemo – E-Commerce Website Testing
+- Type: Manual Testing
 - Testing Approach: Functional Testing
+- Application: SauceDemo
+- Status: In Progress
 
-## Testing Objectives
-- Verify application functionality.
-- Validate login functionality with valid and invalid credentials.
-- Verify product listing and sorting.
-- Test shopping cart functionality.
-- Validate checkout process.
-- Verify order completion and logout functionality.
+**Project Includes:**
+- Test Plan
+- Test Scenarios
+- Test Cases
+- Test Execution Reports
+- Bug Reports
 
-## Modules
-1. Login Module
-2. Products Module
-3. Cart Module
-4. Checkout Module
-5. Order Module
-6. Logout Module
+## Tools
+- Google Chrome
+- Microsoft Excel
+- GitHub
+- Eclipse IDE
+- MySQL Workbench
 
-## Tools Used
-- Browser: Google Chrome
-- Documentation: Microsoft Excel
-- Project Repository: GitHub
-
-## Login Module – Test Execution Summary
-
-| Metric | Result |
-|---|---|
-| Total Test Cases | 6 |
-| Passed | 6 |
-| Failed | 0 |
-| Pass Percentage | 100% |
-
-## Project Structure
-
-```text
-SauceDemo-Ecommerce-Testing/
-│
-├── README.md
-├── Test-Plan/
-│
-├── Login-Module/
-│   ├── Test-Scenarios/
-│   ├── Test-Cases/
-│   ├── Test-Execution/
-│   └── Screenshots/
-│
-├── Products-Module/
-├── Cart-Module/
-├── Checkout-Module/
-└── Order-Module/
-```
-
-## Project Status
-Login Module testing has been completed successfully. Testing of the remaining modules will be performed progressively.
-
-## Note
-This project is created for learning and demonstrating practical manual testing skills.
+## Career Objective
+To build a career in Software Testing and continuously improve my technical and practical testing skills.
