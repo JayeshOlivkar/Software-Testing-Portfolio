@@ -19,10 +19,10 @@ This repository contains my software testing practice, projects, test documentat
 
 ## Projects
 
-### 1. SauceDemo E-Commerce Website – Manual Testing
+### 1. [SauceDemo E-Commerce Website – Manual Testing](https://github.com/JayeshOlivkar/Software-Testing-Portfolio/tree/main/Manual_Testing/SauceDemo-Ecommerce-Testing)
 
 **Project Type:** Manual Testing  
-**Application:** SauceDemo  
+**Application:** [SauceDemo](https://www.saucedemo.com/)  
 **Status:** Completed
 
 Tested the complete e-commerce workflow, including:
