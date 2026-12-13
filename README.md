@@ -1,39 +1,79 @@
 # Software Testing Portfolio
 
-## About Me
-I am learning Software Testing and building practical projects to develop my skills in Manual Testing and Automation Testing.
+Hi! I'm Jayesh Olivkar.
 
-## Skills
+I am learning Software Testing and building practical projects to develop my skills in Manual Testing, Java, SQL, and Automation Testing.
+
+This repository contains my software testing practice, projects, test documentation, and learning progress.
+
+## Technical Skills
+
 - Manual Testing
-- Test Case Design
-- Test Scenario Preparation
-- Test Execution
-- Bug Reporting
-- Java
+- Core Java
 - SQL
 - HTML & CSS
+- Software Testing Fundamentals
+- Test Case Design
+- Bug Reporting
+- Git & GitHub
 
 ## Projects
 
-### 1. SauceDemo – E-Commerce Website Testing
-- Type: Manual Testing
-- Testing Approach: Functional Testing
-- Application: SauceDemo
-- Status: In Progress
+### 1. SauceDemo E-Commerce Website – Manual Testing
 
-**Project Includes:**
+**Project Type:** Manual Testing  
+**Application:** SauceDemo  
+**Status:** Completed
+
+Tested the complete e-commerce workflow, including:
+
+- Login Module
+- Products Module
+- Cart Module
+- Checkout Module
+- Logout Module
+
+**Project Highlights:**
+- 26 Test Cases Executed
+- 26 Test Cases Passed
+- 0 Failed Test Cases
+- 100% Pass Rate
+
+**Documentation Includes:**
 - Test Plan
 - Test Scenarios
 - Test Cases
 - Test Execution Reports
-- Bug Reports
+- Excel Documentation
+- Testing Screenshots
 
 ## Tools
+
 - Google Chrome
 - Microsoft Excel
 - GitHub
+- Visual Studio Code
 - Eclipse IDE
 - MySQL Workbench
 
+## Currently Learning
+
+- Core Java
+- Object-Oriented Programming
+- SQL
+- Manual Testing
+- Automation Testing
+- Selenium WebDriver
+
 ## Career Objective
-To build a career in Software Testing and continuously improve my technical and practical testing skills.
+
+To start my career as a Software Tester / QA Engineer, apply my technical knowledge in real-world projects, and continuously improve my testing and automation skills.
+
+## Connect With Me
+
+- LinkedIn: [Jayesh Olivkar](https://www.linkedin.com/in/jayesh-olivkar-02a307247)
+- GitHub: Jayesh Olivkar
+
+---
+
+Thank you for visiting my Software Testing Portfolio!
